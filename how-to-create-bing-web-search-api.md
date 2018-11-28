@@ -9,3 +9,7 @@
 **(different types of bing cognitive services tutorials)**
 
 > https://www.programmableweb.com/news/bing-search-api-tutorial/how-to/2018/01/28
+
+**(best paper for bing websearch for paginates )**
+
+> https://social.msdn.microsoft.com/Forums/SqlServer/en-US/bb39d2bb-3088-40b3-b93a-283fff5130bc/omit-duplicate-results-when-using-bing-search-api?forum=BingAds
