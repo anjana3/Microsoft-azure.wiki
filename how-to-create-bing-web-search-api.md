@@ -14,6 +14,6 @@
 
 > https://social.msdn.microsoft.com/Forums/SqlServer/en-US/bb39d2bb-3088-40b3-b93a-283fff5130bc/omit-duplicate-results-when-using-bing-search-api?forum=BingAds
 
-**(direct link for web***search azure)**
+**(direct link for web (imp)search azure)**
 
 > https://dev.cognitive.microsoft.com/docs/services/56b43eeccf5ff8098cef3807/operations/56b4447dcf5ff8098cef380d/console
